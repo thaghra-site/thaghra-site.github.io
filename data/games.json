@@ -1,0 +1,41 @@
+{
+ "checked": "2026-12-31",
+ "sources": {
+  "cw": {"name": "CrackWatcher", "url": "https://crackwatcher.com/drm/denuvo"},
+  "ic": {"name": "IsItCracked", "url": "https://isitcracked.com/"},
+  "ck": {"name": "Checkcrack", "url": "https://checkcrack.com/"},
+  "cwp": {"name": "CrackWatchPro", "url": "https://www.crackwatchpro.com/denuvo"}
+ },
+ "games": [
+  {"title": "Watch Dogs: Legion", "appid": 2239550, "released": "2023-01-26", "status": "open", "cracked": "2026-12-29", "votes": {"ic": "open"}},
+  {"title": "South Park: The Fractured But Whole", "appid": 488790, "released": "2017-10-16", "status": "open", "cracked": "2026-12-29", "votes": {"ic": "open"}, "ar": "IsItCracked يذكر أيضًا فك أقدم في 2019.", "en": "IsItCracked also mentions an earlier crack in 2019."},
+  {"title": "Helldivers 2", "appid": 553850, "released": "2024-02-08", "status": "open", "cracked": "2026-12-26", "votes": {"ic": "open"}, "drm": "none"},
+  {"title": "Crimson Desert Enhanced", "appid": 3321460, "released": "2026-03-19", "status": "open", "cracked": "2026-12-26", "votes": {"cw": "open", "cwp": "open", "ic": "open"}, "aka": ["Crimson Desert Enhanced: Charting the Unknown"], "ar": "التاريخ لنسخة Enhanced. النسخة الأساسية انفكت في أغسطس 2026.", "en": "The date is for the Enhanced edition. The base game was cracked in August 2026."},
+  {"title": "Shin Megami Tensei V: Vengeance", "appid": 1875830, "released": "2024-06-13", "status": "open", "cracked": "2026-12-18", "votes": {"cw": "open", "ic": "open"}},
+  {"title": "Hatsune Miku: Project DIVA Mega Mix+", "appid": 1761390, "released": "2022-05-26", "status": "open", "cracked": "2026-12-18", "votes": {"cw": "open", "ic": "open"}},
+  {"title": "Ace Combat 8: Wings of Theve", "appid": 2288340, "released": "2026-10-01", "status": "disputed", "cracked": "2026-12-18", "votes": {"cw": "open", "ic": "open", "cwp": "open", "ck": "locked"}},
+  {"title": "Marvel's Midnight Suns", "appid": 368260, "released": "2022-12-01", "status": "open", "cracked": "2026-12-17", "votes": {"cw": "open", "ic": "open"}, "drm": "removed", "ar": "الناشر شال Denuvo أيضًا، وSteam ما عاد يذكره.", "en": "The publisher also removed Denuvo, and Steam no longer lists it."},
+  {"title": "Dragon Quest Monsters: The Withered World", "appid": 3681610, "released": "2026-12-03", "status": "disputed", "votes": {"cw": "bypass", "ic": "bypass", "cwp": "open"}},
+  {"title": "Rayman Legends Retold", "appid": 4084710, "released": "2026-12-03", "status": "disputed", "votes": {"cw": "bypass", "cwp": "open", "ic": "bypass"}},
+  {"title": "Final Fantasy Resonance", "appid": 3259780, "released": "2026-10-22", "status": "disputed", "votes": {"cw": "open", "cwp": "open", "ck": "locked", "ic": "open"}},
+  {"title": "Phantom Blade Zero", "appid": 4115450, "released": "2026-10-28", "status": "disputed", "votes": {"cw": "open", "cwp": "open", "ck": "locked", "ic": "open"}},
+  {"title": "Football Manager 27", "appid": 4530370, "released": "2026-11-10", "status": "disputed", "votes": {"cw": "open", "cwp": "open", "ic": "bypass"}, "ar": "المصادر تقول إنها انفكت في فترة الدخول المبكر، قبل الإصدار الرسمي.", "en": "Sources date the crack to early November, before the official release."},
+  {"title": "Star Wars: Galactic Racer", "appid": 4078430, "released": "2026-10-06", "status": "open", "votes": {"ck": "open", "cwp": "open", "cw": "open", "ic": "open"}, "ar": "انفكت بين 29 أكتوبر و1 نوفمبر حسب المصدر.", "en": "Cracked between 29 October and 1 November, depending on the source."},
+  {"title": "Planet Zoo 2", "appid": 3219030, "released": "2026-10-13", "status": "disputed", "cracked": "2026-10-29", "votes": {"cw": "open", "cwp": "open", "ic": "bypass"}},
+  {"title": "EA Sports FC 27", "appid": 4080220, "released": "2026-09-24", "status": "disputed", "votes": {"ck": "open", "cw": "open", "ic": "bypass"}, "ar": "Checkcrack يقول في أكتوبر، وCrackWatcher يقول في نوفمبر.", "en": "Checkcrack says October. CrackWatcher says November."},
+  {"title": "Atomfall", "appid": 801800, "released": "2025-03-27", "status": "open", "cracked": "2026-10-07", "votes": {"ck": "open", "cw": "open"}},
+  {"title": "Metaphor: ReFantazio", "appid": 2679460, "released": "2024-10-10", "status": "open", "votes": {"cw": "open"}},
+  {"title": "Persona 4 Golden", "appid": 1113000, "released": "2020-06-13", "status": "open", "votes": {"cw": "open", "ic": "open"}},
+  {"title": "Persona 5 Royal", "appid": 1687950, "released": "2022-10-20", "status": "bypass", "votes": {"ic": "bypass"}},
+  {"title": "Zombie Army 4: Dead War", "appid": 694280, "released": "2021-02-18", "status": "bypass", "votes": {"ic": "bypass"}},
+  {"title": "Total War: Warhammer III", "appid": 1142710, "released": "2022-02-16", "status": "bypass", "votes": {"ic": "bypass"}},
+  {"title": "Soul Hackers 2", "appid": 1777620, "released": "2022-08-25", "status": "bypass", "votes": {"ic": "bypass"}},
+  {"title": "Sonic Racing: CrossWorlds", "appid": 2486820, "released": "2025-09-25", "status": "disputed", "votes": {"ck": "locked", "cw": "open", "ic": "bypass"}},
+  {"title": "Assassin's Creed Valhalla", "appid": 2208920, "released": "2022-12-06", "status": "locked", "votes": {"ic": "locked"}},
+  {"title": "Total War: Pharaoh", "appid": 1937780, "released": "2023-10-11", "status": "locked", "votes": {"cw": "locked"}},
+  {"title": "Beyond Good & Evil 20th Anniversary", "appid": 2556990, "released": "2024-06-24", "status": "locked", "votes": {"cw": "locked"}},
+  {"title": "Resident Evil Requiem", "appid": 3764200, "released": "2026-02-26", "status": "removed", "votes": {"ic": "removed"}, "drm": "removed", "ar": "Capcom شالت Denuvo رسميًا، وSteam ما عاد يذكره.", "en": "The publisher removed Denuvo, and Steam no longer lists it."},
+  {"title": "Stranger Than Heaven", "appid": 4260840, "released": "2027-01-14", "status": "upcoming", "votes": {"ck": "upcoming", "ic": "upcoming", "cwp": "upcoming"}},
+  {"title": "Persona 4 Revival", "appid": 2963950, "released": "2027-02-17", "status": "upcoming", "votes": {"ck": "upcoming"}}
+ ]
+}

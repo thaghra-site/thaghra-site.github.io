@@ -1,0 +1,368 @@
+{
+ "checked": "2026-12-31",
+ "sources": {
+  "bg5": {
+   "name": "BetterGaming PS5",
+   "url": "https://bettergamingyt.com/ps5-jailbreak-status"
+  },
+  "bg4": {
+   "name": "BetterGaming PS4",
+   "url": "https://bettergamingyt.com/ps4-jailbreak-status"
+  },
+  "nc": {
+   "name": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/PS5-jailbreak-reaches-Sony-s-latest-14-42-firmware-as-nexHEN-v1-50-adds-full-support.1490365.0.html"
+  },
+  "cm": {
+   "name": "ConsoleModding",
+   "url": "https://www.consolemodding.it/en/blogs/guide/ps5-ps4-jailbreak-firmware-list"
+  },
+  "pm": {
+   "name": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/en/news/19414/playstation-5-relapse-jailbreak"
+  },
+  "kh": {
+   "name": "Karo (exploit host)",
+   "url": "https://kar0218.github.io"
+  }
+ },
+ "tools": {
+  "ElNino": "https://github.com/BreadJS/elnino",
+  "Relapse": "https://github.com/ntfargo/Relapse-Exploit",
+  "umtx": "https://github.com/PS5Dev/PS5-UMTX-Jailbreak",
+  "Y2JB": "https://github.com/Gezine/Y2JB",
+  "WebKitty": "https://github.com/ArabPixel/WebKitty",
+  "PPPwn": "https://github.com/TheOfficialFloW/PPPwn",
+  "GoldHEN": "https://github.com/GoldHEN/GoldHEN",
+  "etaHEN": "https://github.com/etaHEN/etaHEN",
+  "nexHEN": "https://github.com/ItsJokerZz/nexHEN",
+  "kstuff-ng": "https://github.com/EchoStretch/kstuff-ng"
+ },
+ "consoles": [
+  {
+   "id": "ps5",
+   "name": "PS5",
+   "latest": "14.42",
+   "latestDate": "2026-12-15",
+   "official": "https://www.playstation.com/en-us/support/hardware/ps5/system-software-info/",
+   "bands": [
+    {
+     "label": "14.43+",
+     "status": "locked",
+     "tool": "",
+     "by": "",
+     "sources": [
+      "bg5",
+      "cm"
+     ],
+     "ar": "أي تحديث ينزل بعد 14.42 ما له جيلبريك معلن.",
+     "en": "No public jailbreak for anything released after 14.42."
+    },
+    {
+     "label": "14.00 – 14.42",
+     "status": "partial",
+     "tool": "ElNino (FontRanges)",
+     "by": "BreadJS, Ascend, GK1899, Eymenhuda",
+     "sources": [
+      "bg5",
+      "nc",
+      "pm",
+      "kh"
+     ],
+     "ar": "موجود لكنه جديد وغير مستقر. بلاغات عن أجهزة على 14.42 احتاجت إعادة ضبط المصنع.",
+     "en": "It exists but is new and unstable. Some 14.42 consoles reportedly needed a factory reset."
+    },
+    {
+     "label": "7.00 – 13.60",
+     "status": "open",
+     "tool": "Relapse",
+     "by": "ntfargo",
+     "sources": [
+      "bg5",
+      "pm",
+      "cm"
+     ],
+     "ar": "جيلبريك معلن من سبتمبر 2026.",
+     "en": "Public jailbreak since September 2026."
+    },
+    {
+     "label": "≤ 6.50",
+     "status": "open",
+     "tool": "umtx / Lapse / Y2JB",
+     "by": "SpecterDev, Gezine",
+     "sources": [
+      "bg5",
+      "cm"
+     ],
+     "ar": "مفكوك من زمان، والأداة تختلف حسب الإصدار.",
+     "en": "Long since open. The tool depends on the exact version."
+    }
+   ]
+  },
+  {
+   "id": "ps4",
+   "name": "PS4",
+   "latest": "14.05",
+   "latestDate": "2026-12-15",
+   "official": "https://www.playstation.com/en-us/support/hardware/ps4/system-software-info/",
+   "bands": [
+    {
+     "label": "14.06+",
+     "status": "locked",
+     "tool": "",
+     "by": "",
+     "sources": [
+      "bg4",
+      "cm"
+     ],
+     "ar": "أي تحديث ينزل بعد 14.05 ما له جيلبريك معلن.",
+     "en": "No public jailbreak for anything released after 14.05."
+    },
+    {
+     "label": "14.04 – 14.05",
+     "status": "partial",
+     "tool": "WebKitty + GoldHEN",
+     "by": "SaudiDos, Mansour, ZeroMan",
+     "sources": [
+      "bg4",
+      "cm",
+      "kh"
+     ],
+     "ar": "جديد من ديسمبر 2026. بعض أصحاب PS4 Pro يقولون ما يشتغل عندهم.",
+     "en": "New in December 2026. Some PS4 Pro owners report it fails."
+    },
+    {
+     "label": "6.00 – 14.02",
+     "status": "open",
+     "tool": "WebKitty / PPPwn / Lapse",
+     "by": "ArabPixel, TheFloW",
+     "sources": [
+      "bg4",
+      "cm"
+     ],
+     "ar": "مفكوك، والأداة تختلف حسب الإصدار.",
+     "en": "Open. The tool depends on the exact version."
+    },
+    {
+     "label": "5.08 – 5.56",
+     "status": "disputed",
+     "tool": "",
+     "by": "",
+     "sources": [
+      "bg4",
+      "cm"
+     ],
+     "ar": "ConsoleModding يقول مفكوك، وBetterGaming يقول غير مؤكد.",
+     "en": "ConsoleModding says yes. BetterGaming says not confirmed."
+    },
+    {
+     "label": "4.55 – 5.07",
+     "status": "open",
+     "tool": "WebKitty",
+     "by": "ArabPixel",
+     "sources": [
+      "bg4",
+      "cm"
+     ],
+     "ar": "مفكوك.",
+     "en": "Open."
+    }
+   ]
+  }
+ ],
+ "releases": [
+  {
+   "date": "2026-12-31",
+   "c": "ps5",
+   "name": "etaHEN 3.0 Beta",
+   "by": "etaHEN team",
+   "status": "released",
+   "url": "https://github.com/etaHEN/etaHEN",
+   "ar": "أول نسخة تجريبية 3.0، تضيف دعم 14.00–14.42.",
+   "en": "First 3.0 beta, adds 14.00–14.42 support."
+  },
+  {
+   "date": "2026-12-26",
+   "c": "ps5",
+   "name": "kstuff-ng 1.06",
+   "by": "EchoStretch",
+   "status": "released",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "ar": "يغطي فئة 14 الآن، لكنه جديد وبعض الأجهزة تنهار معه.",
+   "en": "Now covers 14.xx, but it's new and crashes some consoles."
+  },
+  {
+   "date": "2026-12-25",
+   "c": "ps4",
+   "name": "WebKitty 14.05",
+   "by": "ArabPixel",
+   "status": "released",
+   "url": "https://github.com/ArabPixel/WebKitty",
+   "ar": "دعم 14.05 مع GoldHEN v2.4b19.3.",
+   "en": "14.05 support, with GoldHEN v2.4b19.3."
+  },
+  {
+   "date": "2026-12-22",
+   "c": "ps5",
+   "name": "ElNino",
+   "by": "BreadJS, Ascend, GK1899",
+   "status": "released",
+   "url": "https://github.com/BreadJS/elnino",
+   "ar": "أول جيلبريك معلن لـ 14.00–14.42 من المتصفح. يحتاج عدة محاولات.",
+   "en": "First public jailbreak for 14.00–14.42, from the browser. Takes a few tries."
+  },
+  {
+   "date": "2026-12-20",
+   "c": "ps5",
+   "name": "Inkjet",
+   "by": "MotoSquid",
+   "status": "alpha",
+   "url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
+   "ar": "نسخة مبكرة جدًا لـ 14.00 و‏14.10. صفحته تحذّر أن بعض الأجهزة علقت في الوضع الآمن.",
+   "en": "Very early, for 14.00 and 14.10. Its own page warns some consoles got stuck in Safe Mode."
+  },
+  {
+   "date": "2026-12-19",
+   "c": "ps5",
+   "name": "MarHEN v0.1",
+   "by": "ZigZagBoi1",
+   "status": "test",
+   "ar": "تجربة مبنية على كود MotoSquid لـ 14.00. تسمّي نفسها جيلبريك كامل، لكن ما تقدّمه أقل من ذلك.",
+   "en": "A test built on MotoSquid's code, for 14.00. Calls itself a full jailbreak, but offers less."
+  },
+  {
+   "date": "2026-12-15",
+   "c": "ps5",
+   "name": "CLANKER",
+   "by": "Mansour, Jordy",
+   "status": "claimed",
+   "ar": "ادّعوا 14.00–14.40 بشكل خاص، ووُعد به للكريسماس. ما نزل.",
+   "en": "They claimed 14.00–14.40 in private, promised for Christmas. Never came out."
+  },
+  {
+   "date": "2026-11-15",
+   "c": "ps5",
+   "name": "\"14.22 JB\", \"GoldHEN 14.23\"",
+   "status": "fake",
+   "approx": true,
+   "ar": "انتشرت في نوفمبر قبل ElNino بأسابيع. واحدة منها كانت مجرد حزمة لـ 13.60. لا تثق فيها.",
+   "en": "Spread in November, weeks before ElNino. One was just a package for 13.60. Don't trust them."
+  },
+  {
+   "date": "2026-09-20",
+   "c": "ps5",
+   "name": "Relapse",
+   "by": "ntfargo",
+   "status": "released",
+   "url": "https://github.com/ntfargo/Relapse-Exploit",
+   "approx": true,
+   "ar": "جيلبريك 7.00–13.60، معلن من سبتمبر 2026.",
+   "en": "7.00–13.60 jailbreak, public since September 2026."
+  }
+ ],
+ "works": [
+  {
+   "state": "yes",
+   "t": [
+    "برامج الهوم‑برو",
+    "Homebrew apps"
+   ],
+   "p": [
+    "تشتغل عبر محمّل ELF.",
+    "Run through an ELF loader."
+   ]
+  },
+  {
+   "state": "yes",
+   "t": [
+    "نقل ملفات (FTP)",
+    "FTP from a PC"
+   ],
+   "p": [
+    "nexHEN وetaHEN فيهما خادم جاهز.",
+    "nexHEN and etaHEN have a built-in server."
+   ]
+  },
+  {
+   "state": "yes",
+   "t": [
+    "نسخ ألعابك أنت",
+    "Backups of your own games"
+   ],
+   "p": [
+    "أدوات مثل kstuff تفعّلها.",
+    "Tools like kstuff enable them."
+   ]
+  },
+  {
+   "state": "yes",
+   "t": [
+    "غش وطبقة أداء",
+    "Cheats and an overlay"
+   ],
+   "p": [
+    "موجودة في nexHEN، وجديدة.",
+    "In nexHEN, and new."
+   ]
+  },
+  {
+   "state": "partly",
+   "t": [
+    "محاكيات",
+    "Emulators"
+   ],
+   "p": [
+    "PS2 وPS3 وPSP، لكن كثير منها مبكر وخشن.",
+    "PS2, PS3 and PSP, but many are early and rough."
+   ]
+  },
+  {
+   "state": "partly",
+   "t": [
+    "لينكس",
+    "Linux"
+   ],
+   "p": [
+    "محمّل يشتغل على 3.00–13.60.",
+    "A loader runs on 3.00–13.60."
+   ]
+  },
+  {
+   "state": "no",
+   "t": [
+    "يصمد بعد إعادة التشغيل",
+    "Surviving a reboot"
+   ],
+   "p": [
+    "كل جيلبريك PS يشتغل من الذاكرة، فتعيده كل مرة.",
+    "Every PS jailbreak runs in memory, so you re-run it each time."
+   ]
+  }
+ ],
+ "toolVersions": {
+  "umtx": [
+   "v1.2",
+   "2024-09-24T00:53:40Z"
+  ],
+  "Y2JB": [
+   "1.6",
+   "2026-06-09T14:54:35Z"
+  ],
+  "GoldHEN": [
+   "2.4b18",
+   "2024-10-28T05:27:29Z"
+  ],
+  "etaHEN": [
+   "3.0B",
+   "2026-12-31T17:48:37Z"
+  ],
+  "nexHEN": [
+   "v1.50",
+   "2026-12-25T00:31:52Z"
+  ],
+  "kstuff-ng": [
+   "v1.06",
+   "2026-12-26T22:21:05Z"
+  ]
+ }
+}
