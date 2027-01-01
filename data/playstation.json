@@ -166,7 +166,7 @@
       "bg5",
       "cm"
      ],
-     "ar": "مفكوك من زمان، والأداة تختلف حسب الإصدار.",
+     "ar": "مفتوح من زمان، والأداة تختلف حسب الإصدار.",
      "en": "Long since open. The tool depends on the exact version."
     }
    ]
@@ -212,7 +212,7 @@
       "bg4",
       "cm"
      ],
-     "ar": "مفكوك، والأداة تختلف حسب الإصدار.",
+     "ar": "مفتوح، والأداة تختلف حسب الإصدار.",
      "en": "Open. The tool depends on the exact version."
     },
     {
@@ -224,7 +224,7 @@
       "bg4",
       "cm"
      ],
-     "ar": "ConsoleModding يقول مفكوك، وBetterGaming يقول غير مؤكد.",
+     "ar": "ConsoleModding يقول مفتوح، وBetterGaming يقول غير مؤكد.",
      "en": "ConsoleModding says yes. BetterGaming says not confirmed."
     },
     {
@@ -236,7 +236,7 @@
       "bg4",
       "cm"
      ],
-     "ar": "مفكوك.",
+     "ar": "مفتوح.",
      "en": "Open."
     }
    ]
