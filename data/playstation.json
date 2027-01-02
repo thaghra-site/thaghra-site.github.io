@@ -254,6 +254,16 @@
    "en": "New version. Details are on the project page."
   },
   {
+   "date": "2027-01-02",
+   "c": "ps5",
+   "name": "kstuff-ng v1.07",
+   "by": "EchoStretch",
+   "status": "released",
+   "url": "https://github.com/EchoStretch/kstuff-ng",
+   "ar": "إصدار جديد. التفاصيل في صفحة المشروع.",
+   "en": "New version. Details are on the project page."
+  },
+  {
    "date": "2026-12-31",
    "c": "ps5",
    "name": "etaHEN 3.0 Beta",
@@ -443,8 +453,8 @@
    "2027-01-02T03:35:00Z"
   ],
   "kstuff-ng": [
-   "v1.06",
-   "2026-12-26T22:21:05Z"
+   "v1.07",
+   "2027-01-02T15:25:44Z"
   ]
  }
 }

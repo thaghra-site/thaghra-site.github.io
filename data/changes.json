@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-02-kstuff-ng-v1.07",
+  "date": "2027-01-02",
+  "area": "playstation",
+  "ar": "تحديث kstuff-ng إلى v1.07.",
+  "en": "kstuff-ng updated to v1.07.",
+  "source": "https://github.com/EchoStretch/kstuff-ng"
+ },
+ {
   "id": "2027-01-02-nexHEN-v2.00",
   "date": "2027-01-02",
   "area": "playstation",
