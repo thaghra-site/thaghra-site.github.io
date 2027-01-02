@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-02-nexHEN-v2.00",
+  "date": "2027-01-02",
+  "area": "playstation",
+  "ar": "تحديث nexHEN إلى v2.00.",
+  "en": "nexHEN updated to v2.00.",
+  "source": "https://github.com/ItsJokerZz/nexHEN"
+ },
+ {
   "id": "2027-01-01-lost-judgment-open",
   "date": "2027-01-01",
   "area": "pc",

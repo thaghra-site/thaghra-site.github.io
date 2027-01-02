@@ -244,6 +244,16 @@
  ],
  "releases": [
   {
+   "date": "2027-01-02",
+   "c": "ps5",
+   "name": "nexHEN v2.00",
+   "by": "ItsJokerZz",
+   "status": "released",
+   "url": "https://github.com/ItsJokerZz/nexHEN",
+   "ar": "إصدار جديد. التفاصيل في صفحة المشروع.",
+   "en": "New version. Details are on the project page."
+  },
+  {
    "date": "2026-12-31",
    "c": "ps5",
    "name": "etaHEN 3.0 Beta",
@@ -429,8 +439,8 @@
    "2026-12-31T17:48:37Z"
   ],
   "nexHEN": [
-   "v1.50",
-   "2026-12-25T00:31:52Z"
+   "v2.00",
+   "2027-01-02T03:35:00Z"
   ],
   "kstuff-ng": [
    "v1.06",
